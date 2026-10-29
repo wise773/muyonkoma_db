@@ -1,0 +1,97 @@
+# Muyonkoma — Community Case Reporting System
+
+## About the Project
+
+Muyonkoma is a web-based community case-reporting system developed as a software development project. It is designed to provide a platform where users can register, log in, submit case reports, and track the status of their submissions.
+
+The system also includes an administrator interface for reviewing reports and managing their statuses.
+
+The project demonstrates practical application of web development, database management, user authentication, and CRUD (Create, Read, Update, Delete) operations.
+
+## Features
+
+- **User Registration:** Allows users to create accounts.
+- **User Authentication:** Supports user login and logout.
+- **Case Reporting:** Allows users to submit reports with relevant details.
+- **Report Tracking:** Enables users to view their submitted reports and their statuses.
+- **Admin Dashboard:** Provides an interface for administrators to review and manage reports.
+- **Database Integration:** Stores user and report information using MySQL.
+- **Responsive Interface:** Uses web technologies to present the application interface.
+
+## Technologies Used
+
+- **PHP** — Backend development
+- **MySQL** — Database management
+- **HTML** — Page structure
+- **CSS** — Styling and layout
+- **JavaScript** — Client-side interactivity
+- **Apache** — Local web server
+
+## Getting Started
+
+### Prerequisites
+
+Before running the project, make sure you have:
+
+- A computer running Windows, Linux, or macOS
+- XAMPP or WampServer
+- PHP
+- MySQL or MariaDB
+- A web browser
+
+### Installation
+
+1. Clone or download this repository.
+2. Place the project folder in your local web server directory, such as `htdocs` in XAMPP or the equivalent WampServer directory.
+3. Start Apache and MySQL from your local server control panel.
+4. Open phpMyAdmin.
+5. Import the `database_design.sql` file if it is included in the repository.
+6. Check the database settings in `config.php` and adjust them for your local environment.
+7. Open the project in your browser using the appropriate local URL, for example:
+
+   `http://localhost/muyonkoma_db-main/`
+
+The URL depends on the folder name and your local server configuration.
+
+## Learning Objectives
+
+This project helps demonstrate practical skills in:
+
+- PHP application development
+- MySQL database design and integration
+- User authentication and session management
+- Form handling and input validation
+- CRUD operations
+- Basic role-based access control
+- Organizing a web development project
+
+## Security Notice
+
+This project is intended for learning and development purposes. It should not be used to collect real or sensitive case reports until appropriate security testing, privacy safeguards, access controls, and deployment protections have been implemented.
+
+Do not commit real passwords, database credentials, API keys, or other secrets to the repository.
+
+## Future Improvements
+
+Potential improvements include:
+
+- Stronger authentication and session security
+- CSRF protection and improved input validation
+- Better mobile responsiveness and user experience
+- Report search and filtering
+- Notifications for report status changes
+- More detailed administrator activity logs
+- Automated testing and secure deployment
+
+## Author
+
+**Wise Mudenda**
+
+Software Engineering Student  
+Information and Communication University (ICU), Zambia
+
+GitHub: [@wise773](https://github.com/wise773)
+
+## Project Status
+
+Work in progress. Features and documentation may change as development continues.
